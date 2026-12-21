@@ -1,0 +1,8 @@
+{
+  "name": "Gomoku & Tic-Tac-Toe Sheet Maker",
+  "description": "Customize game modes, grid sizes, scoreboards & print styles for printable 100% vector Gomoku and Tic-Tac-Toe paper sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
